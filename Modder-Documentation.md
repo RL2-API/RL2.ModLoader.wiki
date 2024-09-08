@@ -4,13 +4,13 @@ Namespace: Not applicable.
 Description: This is the file that marks your mod to be loaded, also specifying some of it's attributes. It is required for your mod to function.
 
 Example:
-```json
+```yaml
 {
-    "Name": "RL2.API", // Required: The mods display name 
-    "Author": "TacoConKvass", // Optional: The mods author
-    "Version": "0.2.0", // Required: Version. Must follow the specification outlined in https://semver.org/
-    "ModAssembly": "RL2.API.dll", // Required: The relative path to the assembly containing this mods code
-    "LoadAfter": [] // Optional: Which mods should be loaded before this one. Add their display names to the list. If your mod depends on another one, add it to the list.
+    "Name": "RL2.API", # Required: The mods display name 
+    "Author": "TacoConKvass", # Optional: The mods author
+    "Version": "0.2.0", # Required: Version. Must follow the specification outlined in https://semver.org/
+    "ModAssembly": "RL2.API.dll", # Required: The relative path to the assembly containing this mods code
+    "LoadAfter": [] # Optional: Which mods should be loaded before this one. Add their display names to the list. If your mod depends on another one, add it to the list.
 }
 ```
 
